@@ -75,8 +75,8 @@ export default function VoiceFlow({ onComplete, onBack }: Props) {
     recognitionRef.current = rec
 
     rec.onstart = () => setVoiceState('listening')
-    rec.onresult = (e) => {
-      const t = Array.from(e.results).map(r => r[0].transcript).join(' ')
+    rec.onresult = (e: any) => {
+      const t = Array.from(e.results).map((r: any) => r[0].transcript).join(' ')
       setTranscript(t)
     }
     rec.onend = () => {

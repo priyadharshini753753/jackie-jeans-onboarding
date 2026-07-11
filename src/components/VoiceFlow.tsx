@@ -52,7 +52,7 @@ export default function VoiceFlow({ onComplete, onBack }: Props) {
     utt.pitch = 1.05
     // Pick a natural voice if available
     const voices = synthRef.current.getVoices()
-    const preferred = voices.find(v =>
+    const preferred = voices.find((v: any) =>
       v.name.includes('Samantha') || v.name.includes('Karen') ||
       v.name.includes('Google US') || v.lang === 'en-US'
     )

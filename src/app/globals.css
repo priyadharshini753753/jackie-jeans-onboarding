@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { -webkit-tap-highlight-color: transparent; }
+
+body {
+  background: #F8F4ED;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer utilities {
+  .stitch-border {
+    background-image: repeating-linear-gradient(
+      90deg,
+      #C9A84C 0px, #C9A84C 8px,
+      transparent 8px, transparent 14px
+    );
+    height: 1.5px;
+    opacity: 0.4;
+  }
+}
